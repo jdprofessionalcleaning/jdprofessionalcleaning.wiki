@@ -8,7 +8,7 @@ Another reason is that many people are buying and selling homes in Carbondale an
 
 People are also more aware of health issues. They want their homes to be free of allergens and bacteria. Carbondale cleaning services use equipment and safe cleaning solutions. They can remove dust and harmful microbes from homes. This makes people feel safe and healthy in their homes.
 
-![alt](https://lh3.googleusercontent.com/sitesv/APaQ0SRZXRjf-fm4Aag4wQxLzFS7E-6SuspPDnmXlnShbqDCVSgzsjxBk4wNk899tvoc7xHkZAFHjZnNtTYD816rVOyvo-SE1fEaPZrnyoJFCZ6nosWN4c5FdQxdfH3emjkpPZHo4HDG4CcLdXk1Vb0TvWB82cJKTIobdWQQwVuLzEuPkzEzFmb6iA4JMjMHGX2EZNm8tLHU-EMkKuTIarAQioeJ6XK7GOKtutXzPrM=w1280)
+![alt](https://www.dropbox.com/paper/ep/redirect/image?url=https%3A%2F%2Fpaper-attachments.dropboxusercontent.com%2Fs_11F666310300BF36D2877FC7F192AED46E67D0FC5996BFA18E56C9382B52C9B4_1772882501460_imgi_7_post-construction-cleaning.jpeg&hmac=A4JD6H3kA8jjKD1xIZxu1NjZkW%2FDe2PanJRqS7cXq6I%3D)
 
 Businesses in Carbondale are also hiring cleaners. They want their offices and stores to be clean and nice. Cleanliness is important for businesses. It makes customers happy and employees productive. As more businesses open in Carbondale, the demand for cleaning services is increasing.
 
