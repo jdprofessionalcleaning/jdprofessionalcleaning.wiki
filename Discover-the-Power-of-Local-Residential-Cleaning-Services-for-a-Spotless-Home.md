@@ -32,7 +32,7 @@ Choosing from a sea of options can be overwhelming. Here’s how to narrow it do
 
 **1. Read Reviews:** Online platforms and neighborhood forums are goldmines for honest feedback.
 
-**2. Ask About Products: **If green cleaning matters to you, check what products are used.
+**2. Ask About Products:** If green cleaning matters to you, check what products are used.
 
 **3. Clarify Insurance:** Accidents happen. The best companies carry insurance for peace of mind.
 
